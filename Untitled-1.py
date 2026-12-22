@@ -1,4 +1,7 @@
 from random import randint
-people = ["mom", "dad", "sister", "brother"]
+people = ["MOM", "DAD", "SISTER", "BROTHER"]
 person = people[randint(0, len(people) - 1)]
-print(person)
+print(f"YAY!! {person} IS THE WINNER!!!")
+
+
+
